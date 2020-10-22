@@ -1,7 +1,9 @@
 ## PastVu API
 
-Возврашает информацию о фото по номеру
-https://pastvu.com/api2?method=photo.giveForPage&params={"cid":5}
+Поддерживаются слудующие методы:
+
+1. Возврашает информацию о фото по номеру
+* * `https://pastvu.com/api2?method=photo.giveForPage&params={"cid":5}`
 
 Возвращает дерево комментариев по номеру фотографии
 https://pastvu.com/api2?method=comment.giveForObj&params={"cid":23314}
