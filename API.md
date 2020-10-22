@@ -1,4 +1,4 @@
-API
+## PastVu API
 
 Возврашает информацию о фото по номеру
 https://pastvu.com/api2?method=photo.giveForPage&params={"cid":5}
