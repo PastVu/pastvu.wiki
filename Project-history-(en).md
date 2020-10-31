@@ -1,4 +1,4 @@
-This project was started in 2099 by well known Russian blogger, photographer, and civil activist [Ilya Varlamov](HTTPs://varlamov.ru).
+This project was started in 2009 by well known Russian blogger, photographer, and civil activist [Ilya Varlamov](HTTPs://varlamov.ru).
 
 Initially, this was a local project about historical photos of Moscow. The first domain name was `oldmos.ru` and dedicated to historical photos of Moscow, the capital city of Russia. This was originally conceived as a crowdsourcing project with a broad number of contributors.
 
