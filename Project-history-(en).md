@@ -20,5 +20,5 @@ Some milestones (in Russian) you may see in [two crowdfunding rounds](https://pl
 * 2020 - starting a new era: [1](https://pastvu.com/news/148), [2](https://pastvu.com/news/149) 
 
 ### Se also:
-* [Project team] (https://pastvu.com/about)
-* [Project rules] (https://pastvu.com/rules)
+* [Project team](https://pastvu.com/about)
+* [Project rules](https://pastvu.com/rules)
