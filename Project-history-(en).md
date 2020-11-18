@@ -6,6 +6,8 @@ After a short time was added second site `oldsp.ru` - for historical photos of S
 
 In 2013 two projects were merged and migrated into global site PastVu - with a global scope. Principal maintainer and software architect of the new site becomes [Pavel Klimashkin](https://github.com/klimashkin).
 
+In 2020, the project became open source, and a new maintainers joined the development.
+
 Over the years, many people have uploaded, attributed, and geo-located images (photographs, paintings, drawings), under the direction of regional and global moderators and administrators. 
 
 ### Milestones
