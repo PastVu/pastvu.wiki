@@ -8,7 +8,7 @@ In 2013 two projects were merged and migrated into global site PastVu - with a g
 
 In 2020, the project became open source, and new maintainers joined the development.
 
-Over the years, many people have uploaded, attributed, and geo-located images (photographs, paintings, drawings), under the direction of regional and global moderators and administrators. 
+Over the years, many people have uploaded, attributed, and geo-located images (photographs, paintings, drawings), under the leading of regional and global moderators and administrators.
 
 ### Milestones
 Some milestones (in Russian) you may see in [two crowdfunding rounds](https://planeta.ru/139975) and also in these related site news:
