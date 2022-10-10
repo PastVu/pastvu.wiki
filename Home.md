@@ -1,1 +1,1 @@
-All PastVu documentation is located at https://docs.pastvu.com/
+All PastVu documentation is located at https://docs.pastvu.com/en/
